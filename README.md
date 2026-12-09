@@ -1,2 +1,4 @@
-# sobachye-delo
-Redirect to the current Sobachye Delo Mini App
+# Собачье дело — redirect
+
+Публичный репозиторий только для сохранения старого GitHub Pages URL.
+Код приложения находится в приватном репозитории `sobachye-delo-app`.
